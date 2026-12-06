@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>References</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f6f4fb;
+            color: #29263b;
+            padding: 60px 8%;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 64px;
+            color: #514477;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            color: #777387;
+            margin-bottom: 45px;
+            line-height: 1.6;
+        }
+
+        .references {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .reference-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid #e5dfef;
+            box-shadow: 0 5px 20px rgba(70, 55, 100, 0.05);
+
+            opacity: 0;
+            animation: fadeUp 0.8s ease forwards;
+
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .reference-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .reference-card:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .reference-card:nth-child(3) {
+            animation-delay: 0.5s;
+        }
+
+        .reference-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(70, 55, 100, 0.12);
+        }
+
+        .reference-info {
+            flex: 1;
+        }
+
+        .reference-info h2 {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            color: #514477;
+        }
+
+        .reference-info p {
+            color: #777387;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .reference-image {
+            width: 230px;
+            height: 160px;
+            flex-shrink: 0;
+            border: 2px #b9adcf;
+            border-radius: 12px;
+            background: #f0edf7;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: #81769b;
+            text-align: center;
+            overflow: hidden;
+
+            transition: background 0.3s ease;
+        }
+
+        .reference-card:hover .reference-image {
+            background: #e8e1f3;
+        }
+
+        .reference-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .doi {
+            display: inline-block;
+            margin-top: 12px;
+            color: #7563a8;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .doi:hover {
+            text-decoration: underline;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 35px 20px;
+            }
+
+            h1 {
+                font-size: 48px;
+            }
+
+            .reference-card {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .reference-image {
+                width: 100%;
+                height: 190px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>References.</h1>
+
+    <p class="subtitle">
+        A collection of academic journals and research articles
+        exploring procrastination and its psychological aspects.
+    </p>
+
+    <div class="references">
+
+        <!-- REFERENCE 1 -->
+        <div class="reference-card">
+            <div class="reference-info">
+                <h2>
+                    The Nature of Procrastination: A Meta-Analytic
+                    and Theoretical Review of Quintessential
+                    Self-Regulatory Failure
+                </h2>
+
+                <p>
+                    Steel, P. (2007).
+                    Psychological Bulletin, 133(1), 65–94.
+                </p>
+
+                <a class="doi"
+                   href="https://www.researchgate.net/publication/6598646_The_Nature_of_Procrastination_A_Meta-Analytic_and_Theoretical_Review_of_Quintessential_Self-Regulatory_Failure"
+                   target="_blank">
+                    View Article ↗
+                </a>
+            </div>
+
+            <div class="reference-image">
+                <!-- Insert your image here -->
+                <span><img src="https://www.apa.org/pubs/journals/images/bul-150.gif" alt=""></span>
+                <!-- Example: <img src="images/journal1.jpg" alt="Journal 1"> -->
+            </div>
+        </div>
+
+
+        <!-- REFERENCE 2 -->
+        <div class="reference-card">
+            <div class="reference-info">
+                <h2>
+                    Understanding Procrastination: A Case of a Study Skills Course
+                </h2>
+
+                <p>
+                    Hailikari, T., Katajavuori, N., & Asikainen, H. (2021).
+                    Social Psychology of Education, 24, 589–606.
+                </p>
+
+                <a class="doi"
+                   href="https://link.springer.com/article/10.1007/s11218-021-09621-2"
+                   target="_blank">
+                    View Article ↗
+                </a>
+            </div>
+
+            <div class="reference-image">
+                <span><img src="https://jurnal.uibbc.ac.id/public/journals/9/cover_issue_11_en_US.png" alt=""></span>
+                <!-- Example: <img src="images/journal2.jpg" alt="Journal 2"> -->
+            </div>
+        </div>
+
+
+        <!-- REFERENCE 3 -->
+        <div class="reference-card">
+            <div class="reference-info">
+                <h2>
+                    Identifikasi Faktor-Faktor Penyebab Prokrastinasi Akademik Siswa
+                </h2>
+
+                <p>
+                    Setiawati, R., & Nurjanah, A. (2024).
+                    Coution: Journal of Counseling and Education, 5(1), 35–46.
+                </p>
+
+                <a class="doi"
+                   href="https://jurnal.uibbc.ac.id/index.php/coution/article/view/1328/1053"
+                   target="_blank">
+                    View Article ↗
+                </a>
+            </div>
+
+            <div class="reference-image">
+                <span><img src="https://media.licdn.com/dms/image/sync/v2/D4E27AQGQfpj46ukOAw/articleshare-shrink_800/B4EZ2vGgp5IoAI-/0/1776759213250?e=2147483647&v=beta&t=oUaObUpMtZmEZwykIVwyM1UO3nHSAx69jqLQO7FUbh0" alt="Journal 3"></span>
+                <!-- Example: <img src="images/journal3.jpg" alt="Journal 3"> -->
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
